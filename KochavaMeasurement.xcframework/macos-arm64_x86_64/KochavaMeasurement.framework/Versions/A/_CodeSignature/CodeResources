@@ -6,7 +6,7 @@
 	<dict>
 		<key>Resources/Info.plist</key>
 		<data>
-		iwtxxIxBaAPEqKhPvLX2MaBJZ54=
+		Q6z24IKX+j5Y/7Xp2MHccgo03FY=
 		</data>
 		<key>Resources/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -33,7 +33,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Hh1rPXx5Fakz5W5gtiYeLpFSHZoKTKkSS+Sf4PJeKA8=
+			Dw13HsK/nfqryQ7WnS1j8ap2fSVtR8nYctl49aj8Cdk=
 			</data>
 		</dict>
 		<key>Modules/KochavaMeasurement.swiftmodule/arm64-apple-macos.private.swiftinterface</key>
@@ -61,7 +61,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Hh1rPXx5Fakz5W5gtiYeLpFSHZoKTKkSS+Sf4PJeKA8=
+			Dw13HsK/nfqryQ7WnS1j8ap2fSVtR8nYctl49aj8Cdk=
 			</data>
 		</dict>
 		<key>Modules/KochavaMeasurement.swiftmodule/x86_64-apple-macos.private.swiftinterface</key>
@@ -96,7 +96,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			HQ9Xs+O5qqfPCjwSwu4DTmVvi+wsubmR3kcL6pxR3+s=
+			WD8WzKXZIazW28e/E8jVjVFLGc80qNZa3kUIki3Ump0=
 			</data>
 		</dict>
 		<key>Resources/PrivacyInfo.xcprivacy</key>

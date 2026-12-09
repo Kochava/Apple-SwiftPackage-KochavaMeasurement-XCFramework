@@ -40851,1224 +40851,1294 @@
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
       "offset": 36060,
+      "length": 37,
+      "value": "\"Meta.Datapoints.anonIDStringAdapter\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
+      "kind": "StringLiteral",
+      "offset": 36127,
+      "length": 32,
+      "value": "\"collectValueSourceUpdatingBool\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
+      "kind": "BooleanLiteral",
+      "offset": 36161,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
+      "kind": "StringLiteral",
+      "offset": 36247,
+      "length": 45,
+      "value": "\"baseIdentifier+collectValueSourceIdentifier\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
+      "kind": "StringLiteral",
+      "offset": 36294,
+      "length": 43,
+      "value": "\"Meta.Datapoints.anonIDMethodStringAdapter\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
+      "kind": "StringLiteral",
+      "offset": 36367,
+      "length": 32,
+      "value": "\"collectValueSourceUpdatingBool\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
+      "kind": "BooleanLiteral",
+      "offset": 36401,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
+      "kind": "StringLiteral",
+      "offset": 36487,
+      "length": 45,
+      "value": "\"baseIdentifier+collectValueSourceIdentifier\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
+      "kind": "StringLiteral",
+      "offset": 36534,
       "length": 45,
       "value": "\"Measurement.AppTrackingTransparency.adapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 36187,
+      "offset": 36661,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 36234,
+      "offset": 36708,
       "length": 42,
       "value": "\"Measurement.Datapoints.idfvStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 36358,
+      "offset": 36832,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 36405,
+      "offset": 36879,
       "length": 46,
       "value": "\"Networking.Datapoints.ipAddressStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 36533,
+      "offset": 37007,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 36580,
+      "offset": 37054,
       "length": 51,
       "value": "\"Measurement.Datapoints.appStoreReceiptDataAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 36713,
+      "offset": 37187,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 36760,
+      "offset": 37234,
       "length": 60,
       "value": "\"Networking.Datapoints.appMainBundleIdentifierStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 36902,
+      "offset": 37376,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 36949,
+      "offset": 37423,
       "length": 56,
       "value": "\"Measurement.IdentityLink.registrationDictionaryAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 37087,
+      "offset": 37561,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 37134,
+      "offset": 37608,
       "length": 60,
       "value": "\"Measurement.Datapoints.hardwareMachineModelIdStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 37276,
+      "offset": 37750,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 37323,
+      "offset": 37797,
       "length": 55,
       "value": "\"Measurement.Datapoints.deviceOrientationStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 37408,
+      "offset": 37882,
       "length": 32,
       "value": "\"collectValueSourceUpdatingBool\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "BooleanLiteral",
-      "offset": 37442,
+      "offset": 37916,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 37528,
+      "offset": 38002,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 37575,
+      "offset": 38049,
       "length": 63,
       "value": "\"Measurement.Datapoints.mainScreenNativeBoundsHeightIntAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 37720,
+      "offset": 38194,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 37767,
+      "offset": 38241,
       "length": 62,
       "value": "\"Measurement.Datapoints.mainScreenNativeBoundsWidthIntAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 37911,
+      "offset": 38385,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 37958,
+      "offset": 38432,
       "length": 59,
       "value": "\"Measurement.Datapoints.networkConnectionTypeStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 38047,
+      "offset": 38521,
       "length": 32,
       "value": "\"collectValueSourceUpdatingBool\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "BooleanLiteral",
-      "offset": 38081,
+      "offset": 38555,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 38167,
+      "offset": 38641,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 38214,
+      "offset": 38688,
       "length": 58,
       "value": "\"Measurement.Datapoints.mainScreenBrightnessNumberAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 38302,
+      "offset": 38776,
       "length": 32,
       "value": "\"collectValueSourceUpdatingBool\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "BooleanLiteral",
-      "offset": 38336,
+      "offset": 38810,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 38422,
+      "offset": 38896,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 38469,
+      "offset": 38943,
       "length": 62,
       "value": "\"Measurement.Datapoints.appMainBundleDisplayNameStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 38613,
+      "offset": 39087,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 38660,
+      "offset": 39134,
       "length": 58,
       "value": "\"Measurement.Datapoints.appMainBundleVersionStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 38800,
+      "offset": 39274,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 38847,
+      "offset": 39321,
       "length": 63,
       "value": "\"Measurement.Datapoints.appMainBundleShortVersionStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 38992,
+      "offset": 39466,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 39039,
+      "offset": 39513,
       "length": 49,
       "value": "\"Measurement.Datapoints.deviceModelStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 39170,
+      "offset": 39644,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 39217,
+      "offset": 39691,
       "length": 46,
       "value": "\"Networking.Datapoints.osVersionStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 39345,
+      "offset": 39819,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 39392,
+      "offset": 39866,
       "length": 60,
       "value": "\"Measurement.Datapoints.firstPreferredLanguageStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 39482,
+      "offset": 39956,
       "length": 32,
       "value": "\"collectValueSourceUpdatingBool\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "BooleanLiteral",
-      "offset": 39516,
+      "offset": 39990,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 39602,
+      "offset": 40076,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 39649,
+      "offset": 40123,
       "length": 44,
       "value": "\"Measurement.AppLimitAdTracking.boolAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 39723,
+      "offset": 40197,
       "length": 32,
       "value": "\"collectValueSourceUpdatingBool\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "BooleanLiteral",
-      "offset": 39757,
+      "offset": 40231,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 39843,
+      "offset": 40317,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 39890,
+      "offset": 40364,
       "length": 54,
       "value": "\"Tracking.Datapoints.deviceLimitAdTrackingBoolAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 39974,
+      "offset": 40448,
       "length": 32,
       "value": "\"collectValueSourceUpdatingBool\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "BooleanLiteral",
-      "offset": 40008,
+      "offset": 40482,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 40094,
+      "offset": 40568,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 40141,
+      "offset": 40615,
       "length": 45,
       "value": "\"Measurement.Datapoints.osGenuineBoolAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 40268,
+      "offset": 40742,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 40315,
+      "offset": 40789,
       "length": 44,
       "value": "\"Measurement.Datapoints.volumeNumberAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 40389,
+      "offset": 40863,
       "length": 32,
       "value": "\"collectValueSourceUpdatingBool\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "BooleanLiteral",
-      "offset": 40423,
+      "offset": 40897,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 40509,
+      "offset": 40983,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 40556,
+      "offset": 41030,
       "length": 57,
       "value": "\"Measurement.Datapoints.batteryLevelPercentageIntAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 40643,
+      "offset": 41117,
       "length": 32,
       "value": "\"collectValueSourceUpdatingBool\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "BooleanLiteral",
-      "offset": 40677,
+      "offset": 41151,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 40763,
+      "offset": 41237,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 40810,
+      "offset": 41284,
       "length": 50,
       "value": "\"Measurement.Datapoints.batteryStateStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 40890,
+      "offset": 41364,
       "length": 32,
       "value": "\"collectValueSourceUpdatingBool\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "BooleanLiteral",
-      "offset": 40924,
+      "offset": 41398,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 41010,
+      "offset": 41484,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 41057,
+      "offset": 41531,
       "length": 50,
       "value": "\"Measurement.Datapoints.architectureStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 41189,
+      "offset": 41663,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 41236,
+      "offset": 41710,
       "length": 55,
       "value": "\"Measurement.Datapoints.localTimeZoneNameStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 41321,
+      "offset": 41795,
       "length": 32,
       "value": "\"collectValueSourceUpdatingBool\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "BooleanLiteral",
-      "offset": 41355,
+      "offset": 41829,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 41441,
+      "offset": 41915,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 41488,
+      "offset": 41962,
       "length": 61,
       "value": "\"Measurement.Datapoints.currentLocaleIdentifierStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 41579,
+      "offset": 42053,
       "length": 32,
       "value": "\"collectValueSourceUpdatingBool\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "BooleanLiteral",
-      "offset": 41613,
+      "offset": 42087,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 41699,
+      "offset": 42173,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 41746,
+      "offset": 42220,
       "length": 49,
       "value": "\"Measurement.Datapoints.carrierNameStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 41825,
+      "offset": 42299,
       "length": 32,
       "value": "\"collectValueSourceUpdatingBool\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "BooleanLiteral",
-      "offset": 41859,
+      "offset": 42333,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 41945,
+      "offset": 42419,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 41992,
+      "offset": 42466,
       "length": 50,
       "value": "\"Measurement.Datapoints.cellularTypeStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 42072,
+      "offset": 42546,
       "length": 32,
       "value": "\"collectValueSourceUpdatingBool\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "BooleanLiteral",
-      "offset": 42106,
+      "offset": 42580,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 42192,
+      "offset": 42666,
       "length": 21,
       "value": "\"universalIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 42215,
+      "offset": 42689,
       "length": 9,
       "value": "\"consent\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 42306,
+      "offset": 42780,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 42353,
+      "offset": 42827,
       "length": 31,
       "value": "\"Measurement.Deeplinks.adapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 42414,
+      "offset": 42888,
       "length": 5,
       "value": "\"key\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 42421,
+      "offset": 42895,
       "length": 6,
       "value": "\"data\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 42457,
+      "offset": 42931,
       "length": 32,
       "value": "\"collectValueSourceUpdatingBool\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "BooleanLiteral",
-      "offset": 42491,
+      "offset": 42965,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 42577,
+      "offset": 43051,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 42624,
+      "offset": 43098,
       "length": 40,
       "value": "\"Measurement.Datapoints.bootDateAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 42694,
+      "offset": 43168,
       "length": 32,
       "value": "\"collectValueSourceUpdatingBool\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "BooleanLiteral",
-      "offset": 42728,
+      "offset": 43202,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 42814,
+      "offset": 43288,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 42861,
+      "offset": 43335,
       "length": 48,
       "value": "\"Measurement.Datapoints.iabGPPDictionaryAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 42991,
+      "offset": 43465,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 43038,
+      "offset": 43512,
       "length": 48,
       "value": "\"Measurement.Datapoints.iabTCFDictionaryAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 43168,
+      "offset": 43642,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 43215,
+      "offset": 43689,
       "length": 50,
       "value": "\"Measurement.Datapoints.iabUSPrivacyStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 43295,
+      "offset": 43769,
       "length": 32,
       "value": "\"collectValueSourceUpdatingBool\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "BooleanLiteral",
-      "offset": 43329,
+      "offset": 43803,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 43415,
+      "offset": 43889,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 43462,
+      "offset": 43936,
       "length": 59,
       "value": "\"Measurement.Datapoints.sdkGeneratedUserAgentStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 43603,
+      "offset": 44077,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 43650,
+      "offset": 44124,
       "length": 54,
       "value": "\"Measurement.Datapoints.webViewUserAgentStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 43786,
+      "offset": 44260,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 43833,
+      "offset": 44307,
       "length": 39,
       "value": "\"Measurement.Datapoints.vpnBoolAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 43902,
+      "offset": 44376,
       "length": 32,
       "value": "\"collectValueSourceUpdatingBool\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "BooleanLiteral",
-      "offset": 43936,
+      "offset": 44410,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 44022,
+      "offset": 44496,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 44069,
+      "offset": 44543,
       "length": 46,
       "value": "\"Networking.Datapoints.macCatalystBoolAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 44197,
+      "offset": 44671,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 44244,
+      "offset": 44718,
       "length": 44,
       "value": "\"Networking.Datapoints.simulatorBoolAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 44370,
+      "offset": 44844,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 44417,
+      "offset": 44891,
       "length": 39,
       "value": "\"GoogleODM.Datapoints.googleODMAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 44538,
+      "offset": 45012,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 44585,
+      "offset": 45059,
       "length": 51,
       "value": "\"Networking.Transactions.IP.alternateStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 44730,
+      "offset": 45204,
       "length": 30,
       "value": "\"sendTaskLogMessagesPrintBool\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "BooleanLiteral",
-      "offset": 44762,
+      "offset": 45236,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 44780,
+      "offset": 45254,
       "length": 22,
       "value": "\"sessionConfiguration\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "Dictionary",
-      "offset": 44816,
+      "offset": 45290,
       "length": 70,
       "value": "[(\"networkServiceType\", \"responsiveData\")]"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 45381,
+      "offset": 45855,
       "length": 3,
       "value": "\"d\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 45869,
+      "offset": 46343,
       "length": 30,
       "value": "\"Measurement.Install.sendTask\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 45930,
+      "offset": 46404,
       "length": 14,
       "value": "\"install_send\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 46009,
+      "offset": 46483,
       "length": 65,
       "value": "\"Measurement.AppTrackingTransparency.authorizationStatusWaitTask\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 46088,
+      "offset": 46562,
       "length": 70,
       "value": "\"Measurement.AppTrackingTransparency.requestTrackingAuthorizationTask\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 46172,
+      "offset": 46646,
       "length": 46,
       "value": "\"Measurement.AppClips.installDeeplinkWaitTask\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 46232,
+      "offset": 46706,
       "length": 44,
       "value": "\"Measurement.Networking.Config.retrieveTask\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "Array",
-      "offset": 46537,
+      "offset": 47011,
       "length": 68,
       "value": "[\"Measurement.Networking.Config.retrieveTask\"]"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "BooleanLiteral",
-      "offset": 46738,
+      "offset": 47212,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "BooleanLiteral",
-      "offset": 46860,
+      "offset": 47334,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "BooleanLiteral",
-      "offset": 48485,
+      "offset": 48959,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "BooleanLiteral",
-      "offset": 48532,
+      "offset": 49006,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "FloatLiteral",
-      "offset": 48605,
+      "offset": 49079,
       "length": 3,
       "value": "0.0"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 51219,
+      "offset": 51693,
       "length": 41,
       "value": "\"Networking.Tasks.Base.watchedValuesTask\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 51282,
+      "offset": 51756,
       "length": 39,
       "value": "\"Measurement.Install.watchedValuesTask\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 51352,
+      "offset": 51826,
       "length": 24,
       "value": "\"install_watched_values\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "BooleanLiteral",
-      "offset": 57821,
+      "offset": 58295,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "BooleanLiteral",
-      "offset": 61339,
+      "offset": 61813,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 74919,
+      "offset": 75393,
       "length": 31,
       "value": "\"Transaction.uuidStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 74961,
+      "offset": 75435,
       "length": 41,
       "value": "\"Networking.General.appGUIDStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 75012,
+      "offset": 75486,
       "length": 39,
       "value": "\"Networking.General.startedDateAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 75061,
+      "offset": 75535,
       "length": 38,
       "value": "\"Networking.Config.tokenStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 75109,
+      "offset": 75583,
       "length": 46,
       "value": "\"Networking.Datapoints.ipAddressStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 75165,
+      "offset": 75639,
       "length": 46,
       "value": "\"Networking.Datapoints.macCatalystBoolAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 75221,
+      "offset": 75695,
       "length": 46,
       "value": "\"Networking.Datapoints.osVersionStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 75277,
+      "offset": 75751,
       "length": 44,
       "value": "\"Networking.Datapoints.simulatorBoolAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 75332,
+      "offset": 75806,
       "length": 44,
       "value": "\"Measurement.AppLimitAdTracking.boolAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 75386,
+      "offset": 75860,
       "length": 45,
       "value": "\"Measurement.AppTrackingTransparency.adapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 75441,
+      "offset": 75915,
       "length": 39,
       "value": "\"Measurement.CustomIdentifiers.adapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 75490,
+      "offset": 75964,
       "length": 34,
       "value": "\"Measurement.CustomValues.adapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 75534,
+      "offset": 76008,
       "length": 63,
       "value": "\"Measurement.Datapoints.appMainBundleShortVersionStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 75607,
+      "offset": 76081,
       "length": 58,
       "value": "\"Measurement.Datapoints.appMainBundleVersionStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 75675,
+      "offset": 76149,
       "length": 50,
       "value": "\"Measurement.Datapoints.architectureStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 75735,
+      "offset": 76209,
       "length": 61,
       "value": "\"Measurement.Datapoints.currentLocaleIdentifierStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 75806,
+      "offset": 76280,
       "length": 49,
       "value": "\"Measurement.Datapoints.deviceModelStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 75865,
+      "offset": 76339,
       "length": 60,
       "value": "\"Measurement.Datapoints.hardwareMachineModelIdStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 75935,
+      "offset": 76409,
       "length": 48,
       "value": "\"Measurement.Datapoints.iabGPPDictionaryAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 75993,
+      "offset": 76467,
       "length": 48,
       "value": "\"Measurement.Datapoints.iabTCFDictionaryAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 76051,
+      "offset": 76525,
       "length": 50,
       "value": "\"Measurement.Datapoints.iabUSPrivacyStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 76111,
+      "offset": 76585,
       "length": 42,
       "value": "\"Measurement.Datapoints.idfvStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 76163,
+      "offset": 76637,
       "length": 55,
       "value": "\"Measurement.Datapoints.localTimeZoneNameStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 76228,
+      "offset": 76702,
       "length": 59,
       "value": "\"Measurement.Datapoints.sdkGeneratedUserAgentStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 76297,
+      "offset": 76771,
       "length": 47,
       "value": "\"Measurement.Datapoints.userAgentStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 76354,
+      "offset": 76828,
       "length": 54,
       "value": "\"Measurement.Datapoints.webViewUserAgentStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 76418,
+      "offset": 76892,
       "length": 31,
       "value": "\"Measurement.Deeplinks.adapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 76459,
+      "offset": 76933,
       "length": 56,
       "value": "\"Measurement.IdentityLink.registrationDictionaryAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 76525,
+      "offset": 76999,
       "length": 49,
       "value": "\"Measurement.InstallIdentifier.identifierAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 76585,
+      "offset": 77059,
       "length": 69,
       "value": "\"KochavaMeasurement.Product.capabilitiesBitwiseIntegersStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 76664,
+      "offset": 77138,
       "length": 61,
       "value": "\"KochavaMeasurement.Product.standardVersionInfoStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 76736,
+      "offset": 77210,
       "length": 39,
       "value": "\"Tracking.Datapoints.idfaStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "StringLiteral",
-      "offset": 76794,
+      "offset": 77260,
+      "length": 37,
+      "value": "\"Meta.Datapoints.anonIDStringAdapter\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
+      "kind": "StringLiteral",
+      "offset": 77307,
+      "length": 43,
+      "value": "\"Meta.Datapoints.anonIDMethodStringAdapter\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
+      "kind": "StringLiteral",
+      "offset": 77369,
       "length": 29,
       "value": "\"UniversalIdentifier:consent\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Install.swift",
       "kind": "BooleanLiteral",
-      "offset": 77042,
+      "offset": 77617,
       "length": 5,
       "value": "false"
     },
@@ -43188,154 +43258,189 @@
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.swift",
       "kind": "StringLiteral",
-      "offset": 67621,
+      "offset": 67878,
+      "length": 6,
+      "value": "\"data\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.swift",
+      "kind": "StringLiteral",
+      "offset": 67944,
+      "length": 12,
+      "value": "\"fb_anon_id\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.swift",
+      "kind": "StringLiteral",
+      "offset": 68000,
+      "length": 19,
+      "value": "\"fb_anon_id_method\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.swift",
+      "kind": "StringLiteral",
+      "offset": 68081,
+      "length": 19,
+      "value": "\"fb_anon_id_method\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.swift",
+      "kind": "StringLiteral",
+      "offset": 68185,
+      "length": 6,
+      "value": "\"data\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.swift",
+      "kind": "StringLiteral",
+      "offset": 68351,
       "length": 47,
       "value": "\"Transaction.Payload.transform_didCompleteTask\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.swift",
       "kind": "StringLiteral",
-      "offset": 67698,
+      "offset": 68428,
       "length": 59,
       "value": "\"Measurement.Transaction.Payload.transform_didCompleteTask\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.swift",
       "kind": "Dictionary",
-      "offset": 67861,
+      "offset": 68591,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.swift",
       "kind": "StringLiteral",
-      "offset": 67896,
+      "offset": 68626,
       "length": 13,
       "value": "\"transaction\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.swift",
       "kind": "StringLiteral",
-      "offset": 67956,
+      "offset": 68686,
       "length": 8,
       "value": "\"object\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.swift",
       "kind": "StringLiteral",
-      "offset": 68063,
+      "offset": 68793,
       "length": 28,
       "value": "\"additionalHeaderFieldsBool\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.swift",
       "kind": "StringLiteral",
-      "offset": 68363,
+      "offset": 69093,
       "length": 11,
       "value": "\"send_date\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.swift",
       "kind": "StringLiteral",
-      "offset": 68442,
+      "offset": 69172,
       "length": 11,
       "value": "\"send_date\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.swift",
       "kind": "StringLiteral",
-      "offset": 68493,
+      "offset": 69223,
       "length": 11,
       "value": "\"send_date\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.swift",
       "kind": "StringLiteral",
-      "offset": 68961,
+      "offset": 69691,
       "length": 11,
       "value": "\"sdk_debug\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.swift",
       "kind": "BooleanLiteral",
-      "offset": 72555,
+      "offset": 73285,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.swift",
       "kind": "StringLiteral",
-      "offset": 76520,
+      "offset": 77250,
       "length": 21,
       "value": "\"Measurement.adapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.swift",
       "kind": "StringLiteral",
-      "offset": 76572,
+      "offset": 77302,
       "length": 13,
       "value": "\"measurement\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.swift",
       "kind": "BooleanLiteral",
-      "offset": 76692,
+      "offset": 77422,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.swift",
       "kind": "StringLiteral",
-      "offset": 76871,
+      "offset": 77601,
       "length": 28,
       "value": "\"com.kochava.KochavaTracker\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.swift",
       "kind": "StringLiteral",
-      "offset": 76929,
+      "offset": 77659,
       "length": 9,
       "value": "\"Tracker\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.swift",
       "kind": "BooleanLiteral",
-      "offset": 77007,
+      "offset": 77737,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.swift",
       "kind": "FloatLiteral",
-      "offset": 77052,
+      "offset": 77782,
       "length": 4,
       "value": "0.25"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.swift",
       "kind": "BooleanLiteral",
-      "offset": 77110,
+      "offset": 77840,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.swift",
       "kind": "Array",
-      "offset": 78429,
+      "offset": 79159,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.swift",
       "kind": "BooleanLiteral",
-      "offset": 81302,
+      "offset": 82032,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.swift",
       "kind": "BooleanLiteral",
-      "offset": 83774,
+      "offset": 84504,
       "length": 4,
       "value": "true"
     },
@@ -43951,455 +44056,455 @@
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "StringLiteral",
-      "offset": 21526,
+      "offset": 22002,
       "length": 27,
       "value": "\"app_tracking_transparency\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "StringLiteral",
-      "offset": 21699,
+      "offset": 22175,
       "length": 56,
       "value": "\"KochavaMeasurement.Measurement.AppTrackingTransparency\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "Array",
-      "offset": 21800,
+      "offset": 22276,
       "length": 98,
       "value": "[\"KVAAppTrackingTransparency\"]"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "StringLiteral",
-      "offset": 30724,
+      "offset": 31200,
       "length": 45,
       "value": "\"Measurement.AppTrackingTransparency.adapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "StringLiteral",
-      "offset": 30800,
+      "offset": 31276,
       "length": 27,
       "value": "\"app_tracking_transparency\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "StringLiteral",
-      "offset": 30852,
+      "offset": 31328,
       "length": 6,
       "value": "\"data\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "BooleanLiteral",
-      "offset": 30893,
+      "offset": 31369,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "BooleanLiteral",
-      "offset": 30939,
+      "offset": 31415,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "StringLiteral",
-      "offset": 31749,
+      "offset": 32225,
       "length": 97,
       "value": "\"Measurement.AppTrackingTransparency.authorizationStatusAuthorizedNoInferenceBoolOptionalAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "StringLiteral",
-      "offset": 31877,
+      "offset": 32353,
       "length": 13,
       "value": "\"att_asanibo\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "BooleanLiteral",
-      "offset": 31924,
+      "offset": 32400,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "BooleanLiteral",
-      "offset": 32222,
+      "offset": 32698,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "StringLiteral",
-      "offset": 32536,
+      "offset": 33012,
       "length": 71,
       "value": "\"Measurement.AppTrackingTransparency.authorizationStatusAuthorizedTask\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "StringLiteral",
-      "offset": 32638,
+      "offset": 33114,
       "length": 37,
       "value": "\"att_authorization_status_authorized\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "StringLiteral",
-      "offset": 33873,
+      "offset": 34349,
       "length": 79,
       "value": "\"Measurement.AppTrackingTransparency.authorizationStatusRestrictedOrDeniedTask\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "StringLiteral",
-      "offset": 33983,
+      "offset": 34459,
       "length": 47,
       "value": "\"att_authorization_status_denied_or_restricted\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "StringLiteral",
-      "offset": 35494,
+      "offset": 35970,
       "length": 65,
       "value": "\"Measurement.AppTrackingTransparency.authorizationStatusWaitTask\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "StringLiteral",
-      "offset": 35590,
+      "offset": 36066,
       "length": 31,
       "value": "\"att_authorization_status_wait\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "Array",
-      "offset": 35672,
+      "offset": 36148,
       "length": 68,
       "value": "[\"Measurement.Networking.Config.retrieveTask\"]"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "BooleanLiteral",
-      "offset": 36389,
+      "offset": 36865,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "StringLiteral",
-      "offset": 36823,
+      "offset": 37299,
       "length": 3,
       "value": "\"j\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "StringLiteral",
-      "offset": 37360,
+      "offset": 37836,
       "length": 38,
       "value": "\"120cf7c7-e26a-4ec2-b842-2596873ba169\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "StringLiteral",
-      "offset": 38396,
+      "offset": 38872,
       "length": 70,
       "value": "\"Measurement.AppTrackingTransparency.requestTrackingAuthorizationTask\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "StringLiteral",
-      "offset": 38497,
+      "offset": 38973,
       "length": 36,
       "value": "\"att_request_tracking_authorization\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "Array",
-      "offset": 38584,
+      "offset": 39060,
       "length": 68,
       "value": "[\"Measurement.Networking.Config.retrieveTask\"]"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "Array",
-      "offset": 38704,
+      "offset": 39180,
       "length": 68,
       "value": "[\"Measurement.Networking.Config.retrieveTask\"]"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "BooleanLiteral",
-      "offset": 39726,
+      "offset": 40202,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "BooleanLiteral",
-      "offset": 42260,
+      "offset": 42736,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "BooleanLiteral",
-      "offset": 42303,
+      "offset": 42779,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "StringLiteral",
-      "offset": 43154,
+      "offset": 43630,
       "length": 61,
       "value": "\"Measurement.AppTrackingTransparency.customPromptBoolSetTask\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "StringLiteral",
-      "offset": 43246,
+      "offset": 43722,
       "length": 46,
       "value": "\"wrapper_setAppleAttAuthorizationCustomPrompt\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "BooleanLiteral",
-      "offset": 43326,
+      "offset": 43802,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "StringLiteral",
-      "offset": 43842,
+      "offset": 44318,
       "length": 11,
       "value": "\"parameter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "BooleanLiteral",
-      "offset": 43945,
+      "offset": 44421,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "StringLiteral",
-      "offset": 44054,
+      "offset": 44530,
       "length": 9,
       "value": "\"enabled\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "StringLiteral",
-      "offset": 44100,
+      "offset": 44576,
       "length": 9,
       "value": "\"enabled\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "BooleanLiteral",
-      "offset": 44201,
+      "offset": 44677,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "StringLiteral",
-      "offset": 45096,
+      "offset": 45572,
       "length": 65,
       "value": "\"Measurement.AppTrackingTransparency.customPromptDidCompleteTask\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "StringLiteral",
-      "offset": 45192,
+      "offset": 45668,
       "length": 54,
       "value": "\"wrapper_appleAttAuthorizationCustomPromptDidComplete\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "BooleanLiteral",
-      "offset": 45280,
+      "offset": 45756,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "StringLiteral",
-      "offset": 46419,
+      "offset": 46895,
       "length": 48,
       "value": "\"Measurement.AppTrackingTransparency.enableTask\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "StringLiteral",
-      "offset": 46498,
+      "offset": 46974,
       "length": 24,
       "value": "\"wrapper_enableAppleAtt\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "BooleanLiteral",
-      "offset": 46556,
+      "offset": 47032,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "BooleanLiteral",
-      "offset": 46951,
+      "offset": 47427,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "StringLiteral",
-      "offset": 47742,
+      "offset": 48218,
       "length": 68,
       "value": "\"Measurement.AppTrackingTransparency.setAuthorizationStatusWaitTask\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "StringLiteral",
-      "offset": 47841,
+      "offset": 48317,
       "length": 38,
       "value": "\"wrapper_setAppleAttAuthorizationWait\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "BooleanLiteral",
-      "offset": 47913,
+      "offset": 48389,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "StringLiteral",
-      "offset": 48397,
+      "offset": 48873,
       "length": 11,
       "value": "\"parameter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "BooleanLiteral",
-      "offset": 48500,
+      "offset": 48976,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "StringLiteral",
-      "offset": 48625,
+      "offset": 49101,
       "length": 14,
       "value": "\"timeInterval\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "StringLiteral",
-      "offset": 48676,
+      "offset": 49152,
       "length": 14,
       "value": "\"timeInterval\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "BooleanLiteral",
-      "offset": 48782,
+      "offset": 49258,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "StringLiteral",
-      "offset": 49951,
+      "offset": 50427,
       "length": 73,
       "value": "\"Measurement.AppTrackingTransparency.setAutoRequestAuthorizationBoolTask\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "StringLiteral",
-      "offset": 50055,
+      "offset": 50531,
       "length": 45,
       "value": "\"wrapper_setAppleAttAuthorizationAutoRequest\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "BooleanLiteral",
-      "offset": 50134,
+      "offset": 50610,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "StringLiteral",
-      "offset": 50650,
+      "offset": 51126,
       "length": 11,
       "value": "\"parameter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "BooleanLiteral",
-      "offset": 50753,
+      "offset": 51229,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "StringLiteral",
-      "offset": 50862,
+      "offset": 51338,
       "length": 9,
       "value": "\"enabled\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "StringLiteral",
-      "offset": 50908,
+      "offset": 51384,
       "length": 9,
       "value": "\"enabled\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "BooleanLiteral",
-      "offset": 51009,
+      "offset": 51485,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "BooleanLiteral",
-      "offset": 51806,
+      "offset": 52282,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "BooleanLiteral",
-      "offset": 67552,
+      "offset": 68028,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "BooleanLiteral",
-      "offset": 72816,
+      "offset": 73292,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "BooleanLiteral",
-      "offset": 78263,
+      "offset": 78739,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppTrackingTransparency.swift",
       "kind": "BooleanLiteral",
-      "offset": 78403,
+      "offset": 78879,
       "length": 5,
       "value": "false"
     },
@@ -44520,7 +44625,7 @@
       "kind": "StringLiteral",
       "offset": 2373,
       "length": 8,
-      "value": "\"11.0.0\""
+      "value": "\"11.1.0\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Product.swift",
@@ -45393,63 +45498,63 @@
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaEnhancement\/Sources\/KochavaEnhancement\/TransactionEnhancer.swift",
       "kind": "StringLiteral",
-      "offset": 7379,
+      "offset": 7572,
       "length": 47,
       "value": "\"Transaction.Payload.transform_didCompleteTask\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaEnhancement\/Sources\/KochavaEnhancement\/TransactionEnhancer.swift",
       "kind": "StringLiteral",
-      "offset": 7457,
+      "offset": 7650,
       "length": 55,
       "value": "\"enhancement_transaction_payload_transform_didComplete\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaEnhancement\/Sources\/KochavaEnhancement\/TransactionEnhancer.swift",
       "kind": "BooleanLiteral",
-      "offset": 7544,
+      "offset": 7737,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaEnhancement\/Sources\/KochavaEnhancement\/TransactionEnhancer.swift",
       "kind": "BooleanLiteral",
-      "offset": 7583,
+      "offset": 7776,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaEnhancement\/Sources\/KochavaEnhancement\/TransactionEnhancer.swift",
       "kind": "StringLiteral",
-      "offset": 7947,
+      "offset": 8140,
       "length": 13,
       "value": "\"transaction\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaEnhancement\/Sources\/KochavaEnhancement\/TransactionEnhancer.swift",
       "kind": "StringLiteral",
-      "offset": 8034,
+      "offset": 8227,
       "length": 8,
       "value": "\"object\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaEnhancement\/Sources\/KochavaEnhancement\/TransactionEnhancer.swift",
       "kind": "StringLiteral",
-      "offset": 8140,
+      "offset": 8333,
       "length": 28,
       "value": "\"additionalHeaderFieldsBool\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaEnhancement\/Sources\/KochavaEnhancement\/TransactionEnhancer.swift",
       "kind": "StringLiteral",
-      "offset": 8309,
+      "offset": 8502,
       "length": 11,
       "value": "\"send_date\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaEnhancement\/Sources\/KochavaEnhancement\/TransactionEnhancer.swift",
       "kind": "StringLiteral",
-      "offset": 8374,
+      "offset": 8567,
       "length": 11,
       "value": "\"send_date\""
     },
@@ -47026,7 +47131,7 @@
       "kind": "StringLiteral",
       "offset": 11246,
       "length": 38,
-      "value": "\"120cf7c7-e26a-4ec2-b842-2596873ba169\""
+      "value": "\"e09cd449-b6aa-4cfb-b87d-33c8070e7717\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.AppClips.swift",
@@ -49832,328 +49937,384 @@
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
       "kind": "StringLiteral",
       "offset": 18172,
+      "length": 37,
+      "value": "\"Meta.Datapoints.anonIDStringAdapter\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
+      "kind": "StringLiteral",
+      "offset": 18239,
+      "length": 42,
+      "value": "\"collectValueSourceExcludeIdentifierArray\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
+      "kind": "Array",
+      "offset": 18283,
+      "length": 50,
+      "value": "[\"Measurement.Networking.ValueSources.collection\"]"
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
+      "kind": "StringLiteral",
+      "offset": 18415,
+      "length": 45,
+      "value": "\"baseIdentifier+collectValueSourceIdentifier\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
+      "kind": "StringLiteral",
+      "offset": 18462,
+      "length": 43,
+      "value": "\"Meta.Datapoints.anonIDMethodStringAdapter\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
+      "kind": "StringLiteral",
+      "offset": 18535,
+      "length": 42,
+      "value": "\"collectValueSourceExcludeIdentifierArray\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
+      "kind": "Array",
+      "offset": 18579,
+      "length": 50,
+      "value": "[\"Measurement.Networking.ValueSources.collection\"]"
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
+      "kind": "StringLiteral",
+      "offset": 18711,
+      "length": 45,
+      "value": "\"baseIdentifier+collectValueSourceIdentifier\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
+      "kind": "StringLiteral",
+      "offset": 18758,
       "length": 42,
       "value": "\"Measurement.Datapoints.idfvStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
       "kind": "StringLiteral",
-      "offset": 18244,
+      "offset": 18830,
       "length": 42,
       "value": "\"collectValueSourceExcludeIdentifierArray\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
       "kind": "Array",
-      "offset": 18288,
+      "offset": 18874,
       "length": 50,
       "value": "[\"Measurement.Networking.ValueSources.collection\"]"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
       "kind": "StringLiteral",
-      "offset": 18420,
+      "offset": 19006,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
       "kind": "StringLiteral",
-      "offset": 18467,
+      "offset": 19053,
       "length": 58,
       "value": "\"Measurement.Datapoints.appMainBundleVersionStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
       "kind": "StringLiteral",
-      "offset": 18555,
+      "offset": 19141,
       "length": 42,
       "value": "\"collectValueSourceExcludeIdentifierArray\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
       "kind": "Array",
-      "offset": 18599,
+      "offset": 19185,
       "length": 50,
       "value": "[\"Measurement.Networking.ValueSources.collection\"]"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
       "kind": "StringLiteral",
-      "offset": 18731,
+      "offset": 19317,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
       "kind": "StringLiteral",
-      "offset": 18778,
+      "offset": 19364,
       "length": 63,
       "value": "\"Measurement.Datapoints.appMainBundleShortVersionStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
       "kind": "StringLiteral",
-      "offset": 18871,
+      "offset": 19457,
       "length": 42,
       "value": "\"collectValueSourceExcludeIdentifierArray\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
       "kind": "Array",
-      "offset": 18915,
+      "offset": 19501,
       "length": 50,
       "value": "[\"Measurement.Networking.ValueSources.collection\"]"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
       "kind": "StringLiteral",
-      "offset": 19047,
+      "offset": 19633,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
       "kind": "StringLiteral",
-      "offset": 19094,
+      "offset": 19680,
       "length": 46,
       "value": "\"Networking.Datapoints.osVersionStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
       "kind": "StringLiteral",
-      "offset": 19170,
+      "offset": 19756,
       "length": 42,
       "value": "\"collectValueSourceExcludeIdentifierArray\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
       "kind": "Array",
-      "offset": 19214,
+      "offset": 19800,
       "length": 50,
       "value": "[\"Measurement.Networking.ValueSources.collection\"]"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
       "kind": "StringLiteral",
-      "offset": 19346,
+      "offset": 19932,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
       "kind": "StringLiteral",
-      "offset": 19393,
+      "offset": 19979,
       "length": 45,
       "value": "\"Measurement.Datapoints.osGenuineBoolAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
       "kind": "StringLiteral",
-      "offset": 19468,
+      "offset": 20054,
       "length": 42,
       "value": "\"collectValueSourceExcludeIdentifierArray\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
       "kind": "Array",
-      "offset": 19512,
+      "offset": 20098,
       "length": 50,
       "value": "[\"Measurement.Networking.ValueSources.collection\"]"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
       "kind": "StringLiteral",
-      "offset": 19644,
+      "offset": 20230,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
       "kind": "StringLiteral",
-      "offset": 19691,
+      "offset": 20277,
       "length": 60,
       "value": "\"Measurement.Datapoints.firstPreferredLanguageStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
       "kind": "StringLiteral",
-      "offset": 19781,
+      "offset": 20367,
       "length": 42,
       "value": "\"collectValueSourceExcludeIdentifierArray\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
       "kind": "Array",
-      "offset": 19825,
+      "offset": 20411,
       "length": 50,
       "value": "[\"Measurement.Networking.ValueSources.collection\"]"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
       "kind": "StringLiteral",
-      "offset": 19957,
+      "offset": 20543,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
       "kind": "StringLiteral",
-      "offset": 20004,
+      "offset": 20590,
       "length": 55,
       "value": "\"Measurement.Datapoints.localTimeZoneNameStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
       "kind": "StringLiteral",
-      "offset": 20089,
+      "offset": 20675,
       "length": 42,
       "value": "\"collectValueSourceExcludeIdentifierArray\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
       "kind": "Array",
-      "offset": 20133,
+      "offset": 20719,
       "length": 50,
       "value": "[\"Measurement.Networking.ValueSources.collection\"]"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
       "kind": "StringLiteral",
-      "offset": 20265,
+      "offset": 20851,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
       "kind": "StringLiteral",
-      "offset": 20312,
+      "offset": 20898,
       "length": 61,
       "value": "\"Measurement.Datapoints.currentLocaleIdentifierStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
       "kind": "StringLiteral",
-      "offset": 20403,
+      "offset": 20989,
       "length": 42,
       "value": "\"collectValueSourceExcludeIdentifierArray\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
       "kind": "Array",
-      "offset": 20447,
+      "offset": 21033,
       "length": 50,
       "value": "[\"Measurement.Networking.ValueSources.collection\"]"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
       "kind": "StringLiteral",
-      "offset": 20579,
+      "offset": 21165,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
       "kind": "StringLiteral",
-      "offset": 20626,
+      "offset": 21212,
       "length": 28,
       "value": "\"Transaction.consentAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
       "kind": "StringLiteral",
-      "offset": 20736,
+      "offset": 21322,
       "length": 45,
       "value": "\"baseIdentifier+collectValueSourceIdentifier\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
       "kind": "StringLiteral",
-      "offset": 20783,
+      "offset": 21369,
       "length": 45,
       "value": "\"Measurement.AppTrackingTransparency.adapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
       "kind": "StringLiteral",
-      "offset": 21448,
+      "offset": 22034,
       "length": 30,
       "value": "\"Measurement.Updates.sendTask\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
       "kind": "StringLiteral",
-      "offset": 21513,
+      "offset": 22099,
       "length": 14,
       "value": "\"updates_send\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
       "kind": "StringLiteral",
-      "offset": 21604,
+      "offset": 22190,
       "length": 30,
       "value": "\"Measurement.Install.sendTask\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
       "kind": "StringLiteral",
-      "offset": 21652,
+      "offset": 22238,
       "length": 44,
       "value": "\"Measurement.Networking.Config.retrieveTask\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
       "kind": "Array",
-      "offset": 21976,
+      "offset": 22562,
       "length": 76,
       "value": "[\"Measurement.Networking.Config.retrieveTask\"]"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
       "kind": "BooleanLiteral",
-      "offset": 22221,
+      "offset": 22807,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
       "kind": "BooleanLiteral",
-      "offset": 22355,
+      "offset": 22941,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
       "kind": "BooleanLiteral",
-      "offset": 22560,
+      "offset": 23146,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
       "kind": "BooleanLiteral",
-      "offset": 22673,
+      "offset": 23259,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
       "kind": "BooleanLiteral",
-      "offset": 25248,
+      "offset": 25834,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
       "kind": "BooleanLiteral",
-      "offset": 26174,
+      "offset": 26760,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeasurement\/Sources\/KochavaMeasurement\/Measurement.Updates.swift",
       "kind": "BooleanLiteral",
-      "offset": 26314,
+      "offset": 26900,
       "length": 5,
       "value": "false"
     },

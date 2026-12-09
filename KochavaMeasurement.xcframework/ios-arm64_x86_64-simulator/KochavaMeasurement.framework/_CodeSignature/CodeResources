@@ -14,11 +14,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		qlyJZK7jNEnzFXAVPUb4APehBao=
+		hdW8j4qvuou0wXF13TgChiP+2ug=
 		</data>
 		<key>Modules/KochavaMeasurement.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		KWyWtl5hkqWbs2lx/B6qQixNpgg=
+		CyoVlVkZ19ReGwxfD7/pAvk5JDs=
 		</data>
 		<key>Modules/KochavaMeasurement.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -34,7 +34,7 @@
 		</data>
 		<key>Modules/KochavaMeasurement.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		KWyWtl5hkqWbs2lx/B6qQixNpgg=
+		CyoVlVkZ19ReGwxfD7/pAvk5JDs=
 		</data>
 		<key>Modules/KochavaMeasurement.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -77,7 +77,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Dt/ajDB+LhxNwAELNPRpAq6EfqR/5OGIfAqIOftmNFw=
+			AacrTxa8V7f+FbDLR+3DMYtw4nXU7IMt4XvgixGFEU0=
 			</data>
 		</dict>
 		<key>Modules/KochavaMeasurement.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -105,7 +105,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Dt/ajDB+LhxNwAELNPRpAq6EfqR/5OGIfAqIOftmNFw=
+			AacrTxa8V7f+FbDLR+3DMYtw4nXU7IMt4XvgixGFEU0=
 			</data>
 		</dict>
 		<key>Modules/KochavaMeasurement.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
